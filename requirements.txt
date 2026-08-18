@@ -1,0 +1,4 @@
+scikit-learn>=1.3
+pytest>=7.0
+anthropic>=0.30   # opcional, só necessário para usar extract_metadata_llm de verdade
+pypdf>=4.0        # opcional, só necessário para ingerir PDFs reais
